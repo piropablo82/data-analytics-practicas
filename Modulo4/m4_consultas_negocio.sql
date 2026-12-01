@@ -1,3 +1,5 @@
+use Ventas_Tech_DB
+
 --Consulta 1 — Resumen ejecutivo mensual
 select 
 	sum(cantidad * precio_unitario) as total_facturado,
